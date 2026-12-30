@@ -1,0 +1,96 @@
+{
+  "format": 1,
+  "base": "NBA2K27.ROS",
+  "base_sha1": "c1b8d69d3fa46a9d135e466a562a9700c769c700",
+  "updated": "2026-12-30",
+  "trades": [
+    {
+      "id": "2026-12-16-den-lac",
+      "status": "official",
+      "date": "2026-12-16",
+      "moves": [
+        {
+          "index": 211,
+          "uid": 4095,
+          "name": "Aaron Gordon",
+          "from": "Nuggets",
+          "to": "Clippers",
+          "number": 32
+        },
+        {
+          "index": 529,
+          "uid": 7524,
+          "name": "Zeke Nnaji",
+          "from": "Nuggets",
+          "to": "Clippers",
+          "number": 20,
+          "note": "sources differ: 20 or 22"
+        },
+        {
+          "index": 436,
+          "uid": 7828,
+          "name": "Rui Hachimura",
+          "from": "Clippers",
+          "to": "Nuggets",
+          "number": 8
+        },
+        {
+          "index": 127,
+          "uid": 7293,
+          "name": "Derrick Jones Jr.",
+          "from": "Clippers",
+          "to": "Nuggets",
+          "number": 24
+        },
+        {
+          "index": 43,
+          "uid": 7205,
+          "name": "Kris Dunn",
+          "from": "Clippers",
+          "to": "Nuggets",
+          "number": 22
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-was-gsw",
+      "status": "reported",
+      "date": "2026-12-29",
+      "note": "may still change; other teams may join",
+      "moves": [
+        {
+          "index": 197,
+          "uid": 2454,
+          "name": "Anthony Davis",
+          "from": "Wizards",
+          "to": "Warriors",
+          "number": null
+        },
+        {
+          "index": 422,
+          "uid": 2488,
+          "name": "Draymond Green",
+          "from": "Warriors",
+          "to": "Wizards",
+          "number": null
+        },
+        {
+          "index": 228,
+          "uid": 4455,
+          "name": "Kristaps Porzingis",
+          "from": "Warriors",
+          "to": "Wizards",
+          "number": null
+        },
+        {
+          "index": 3190,
+          "uid": 12058,
+          "name": "Moses Moody",
+          "from": "Warriors",
+          "to": "Wizards",
+          "number": null
+        }
+      ]
+    }
+  ]
+}
