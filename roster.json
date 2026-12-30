@@ -15,7 +15,8 @@
           "name": "Aaron Gordon",
           "from": "Nuggets",
           "to": "Clippers",
-          "number": 32
+          "number": 32,
+          "portrait": 4095
         },
         {
           "index": 529,
@@ -24,7 +25,8 @@
           "from": "Nuggets",
           "to": "Clippers",
           "number": 20,
-          "note": "sources differ: 20 or 22"
+          "note": "sources differ: 20 or 22",
+          "portrait": 2724
         },
         {
           "index": 436,
@@ -32,7 +34,8 @@
           "name": "Rui Hachimura",
           "from": "Clippers",
           "to": "Nuggets",
-          "number": 8
+          "number": 8,
+          "portrait": 1826
         },
         {
           "index": 127,
@@ -40,7 +43,8 @@
           "name": "Derrick Jones Jr.",
           "from": "Clippers",
           "to": "Nuggets",
-          "number": 24
+          "number": 24,
+          "portrait": 7293
         },
         {
           "index": 43,
@@ -48,7 +52,20 @@
           "name": "Kris Dunn",
           "from": "Clippers",
           "to": "Nuggets",
-          "number": 22
+          "number": 22,
+          "portrait": 7205
+        }
+      ],
+      "items": [
+        {
+          "to": "Clippers",
+          "from": "Nuggets",
+          "text": "2031 1ST ROUND PICK (via CLE)"
+        },
+        {
+          "to": "Clippers",
+          "from": "Nuggets",
+          "text": "2032 2ND ROUND PICK (via SAC)"
         }
       ]
     },
@@ -64,7 +81,8 @@
           "name": "Anthony Davis",
           "from": "Wizards",
           "to": "Warriors",
-          "number": null
+          "number": null,
+          "portrait": 2444
         },
         {
           "index": 422,
@@ -72,7 +90,8 @@
           "name": "Draymond Green",
           "from": "Warriors",
           "to": "Wizards",
-          "number": null
+          "number": null,
+          "portrait": 2478
         },
         {
           "index": 228,
@@ -80,7 +99,8 @@
           "name": "Kristaps Porzingis",
           "from": "Warriors",
           "to": "Wizards",
-          "number": null
+          "number": null,
+          "portrait": 4455
         },
         {
           "index": 3190,
@@ -88,9 +108,82 @@
           "name": "Moses Moody",
           "from": "Warriors",
           "to": "Wizards",
-          "number": null
+          "number": null,
+          "portrait": 7798
+        }
+      ],
+      "items": [
+        {
+          "to": "Wizards",
+          "from": "Warriors",
+          "text": "2032 1ST ROUND PICK"
         }
       ]
+    }
+  ],
+  "forms": [
+    {
+      "index": 196,
+      "uid": 1013,
+      "name": "LeBron James",
+      "form": 107,
+      "release": 131
+    },
+    {
+      "index": 330,
+      "uid": 1603,
+      "name": "James Harden",
+      "form": 103,
+      "release": 127
+    },
+    {
+      "index": 75,
+      "uid": 1959,
+      "name": "Paul George",
+      "form": 99,
+      "release": 123
+    },
+    {
+      "index": 19,
+      "uid": 1516,
+      "name": "Brook Lopez",
+      "form": 116,
+      "release": 140
+    },
+    {
+      "index": 253,
+      "uid": 2328,
+      "name": "Kyrie Irving",
+      "form": 106,
+      "release": 130
+    },
+    {
+      "index": 252,
+      "uid": 1411,
+      "name": "Kevin Durant",
+      "form": 91,
+      "release": 115
+    },
+    {
+      "index": 166,
+      "uid": 2460,
+      "name": "Harrison Barnes",
+      "form": 74,
+      "release": 98
+    },
+    {
+      "index": 404,
+      "uid": 2459,
+      "name": "Damian Lillard",
+      "form": 115,
+      "release": 139
+    },
+    {
+      "index": 429,
+      "uid": 1612,
+      "name": "Stephen Curry",
+      "form": 88,
+      "release": 112
     }
   ]
 }
