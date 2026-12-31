@@ -19,7 +19,8 @@ for t in sorted(ros['trades'], key=lambda t: t.get('date', '')):      # the same
         if not p: E(w + ': index not in players.json'); continue
         if p['uid'] != m.get('uid'): E('%s: uid is %s' % (w, p['uid']))
         if at[p['index']] != m.get('from'): E('%s: "from" must be %s, where he is before this trade' % (w, at[p['index']]))
-        if m.get('to') not in teams or m.get('to') == m.get('from'): E(w + ': "to"')
+        if m.get('to') not in teams or m.get('to') == FA == m.get('from'): E(w + ': "to"')
+        elif m['to'] == m.get('from') and (m.get('number') is None or any(k in m for k in ('starter', 'minutes', 'replaces'))): E(w + ': stays in his team: only a new "number", no line-up')
         else: at[p['index']] = m['to']; done.append((w, m))
         if m.get('starter', True) not in (True, False) or not isinstance(m.get('starter', True), bool): E(w + ': starter is true or false')
         x = m.get('minutes')

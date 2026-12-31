@@ -81,7 +81,7 @@
           "name": "Anthony Davis",
           "from": "Wizards",
           "to": "Warriors",
-          "number": null,
+          "number": 3,
           "portrait": 2444
         },
         {
@@ -110,6 +110,15 @@
           "to": "Wizards",
           "number": null,
           "portrait": 7798
+        },
+        {
+          "index": 3197,
+          "uid": 12065,
+          "name": "Will Richard",
+          "from": "Warriors",
+          "to": "Warriors",
+          "number": 7,
+          "portrait": 2455
         }
       ],
       "items": [

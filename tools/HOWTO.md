@@ -6,6 +6,7 @@
    Traded again: a new entry with a later date; the last one counts. Old entries stay.
    Signed: `"from": "Free agents"`. Waived: `"to": "Free agents"`. Somebody who is not in `players.json` can not be added.
 4. `number`: the new jersey number when it is confirmed, else `null`.
+   Only a new number for somebody who stays (he gave his number to the new player): `from` and `to` are both his team, with `number`, without line-up.
 5. Line-up, only when needed, in the move of the player:
    - `"starter": true`: he starts. `"replaces": <index>`: he starts in the place of this one, who goes to the bench (use it when two good players have the same position).
    - `"starter": false`: he comes from the bench although he was a starter before.
