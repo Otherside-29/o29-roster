@@ -2,7 +2,7 @@
   "format": 1,
   "base": "NBA2K27.ROS",
   "base_sha1": "c1b8d69d3fa46a9d135e466a562a9700c769c700",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "trades": [
     {
       "id": "2026-12-16-den-lac",
@@ -70,10 +70,26 @@
       ]
     },
     {
+      "id": "2026-12-28-den-waive",
+      "status": "official",
+      "date": "2026-12-28",
+      "moves": [
+        {
+          "index": 346,
+          "uid": 1605,
+          "name": "DeMar DeRozan",
+          "from": "Nuggets",
+          "to": "Free agents",
+          "number": null,
+          "portrait": 1605
+        }
+      ],
+      "items": []
+    },
+    {
       "id": "2026-12-29-was-gsw",
-      "status": "reported",
-      "date": "2026-12-29",
-      "note": "may still change; other teams may join",
+      "status": "official",
+      "date": "2026-12-31",
       "moves": [
         {
           "index": 197,
