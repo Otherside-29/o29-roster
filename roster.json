@@ -2,7 +2,7 @@
   "format": 1,
   "base": "NBA2K27.ROS",
   "base_sha1": "c1b8d69d3fa46a9d135e466a562a9700c769c700",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "trades": [
     {
       "id": "2026-12-16-den-lac",
@@ -144,6 +144,40 @@
           "text": "2032 1ST ROUND PICK"
         }
       ]
+    },
+    {
+      "id": "2026-12-31-was-waive",
+      "status": "reported",
+      "date": "2026-12-31",
+      "moves": [
+        {
+          "index": 3309,
+          "uid": 12177,
+          "name": "Tristan Vukcevic",
+          "from": "Wizards",
+          "to": "Free agents",
+          "number": null,
+          "portrait": 7203
+        }
+      ],
+      "items": []
+    },
+    {
+      "id": "2026-12-31-was-buyout",
+      "status": "reported",
+      "date": "2026-12-31",
+      "moves": [
+        {
+          "index": 228,
+          "uid": 4455,
+          "name": "Kristaps Porzingis",
+          "from": "Wizards",
+          "to": "Free agents",
+          "number": null,
+          "portrait": 4455
+        }
+      ],
+      "items": []
     }
   ],
   "forms": [
