@@ -5,7 +5,9 @@
    Add --dry to see it without publishing.
 version.json belongs to both. It is always taken fresh from GitHub: version + 1 and date of today (Manila), the keys of the other one stay as they are there.
 If the other one publishes in the same moment, GitHub refuses the second push; it is then made again on top of the newest state. Nothing is ever forced, your folder is not changed.
-Without a real change nothing is published and the version stays."""
+Without a real change nothing is published and the version stays.
+portraits: if roster.json or players.json changed on GitHub since this folder was pulled, nothing is published, also if it happens in the last second.
+Exit code: 0 published or nothing new, 3 the portraits have to be made again from newer roster data, 1 something else."""
 import argparse, datetime, json, os, subprocess, sys, tempfile, time
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 a = argparse.ArgumentParser(); a.add_argument('part', choices=('roster', 'portraits')); a.add_argument('-m', required=True); a.add_argument('--dry', action='store_true'); a.add_argument('--branch', default='main'); a = a.parse_args()
@@ -34,6 +36,8 @@ for turn in range(6):
         for p in want: 
             if mine(p) != there(tip, p): new[p] = mine(p)
         for p in have - want: new[p] = None
+        for p in ('roster.json', 'players.json'):                              # the portraits were made from these: they must still be the newest
+            if there(tip, p) != there(base, p) or mine(p) != there(base, p): print(p + ' is not the newest any more: nothing published. Pull, make the portraits again from the new data, publish again'); sys.exit(3)
         my = json.loads(mine('version.json')); ver = {k: v for k, v in ver.items() if not k.startswith('portraits')}; ver.update({k: v for k, v in my.items() if k.startswith('portraits')})
     if not new and json.dumps(ver, sort_keys=True) == was: print('nothing new, not published'); sys.exit(0)
     ver['version'] = json.loads(was)['version'] + 1; ver['date'] = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=8)).strftime('%Y-%m-%d'); new['version.json'] = (json.dumps(ver, indent=2, ensure_ascii=False) + '\n').encode()
