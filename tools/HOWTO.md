@@ -13,7 +13,7 @@
    - `"minutes": 0 to 48`.
    Nothing said: who was a starter starts if a starter left his new team, else he comes from the bench with 20 minutes at most. A signed free agent does not play until `minutes` or `starter` is said. The updater makes the total 240 by itself.
 6. A reported trade that became official: change `status`. A trade that fell through: remove it.
-7. `updated` in `roster.json`, `version` + 1 and `date` in `version.json`.
-8. `python3 tools/check.py` must say OK. Then publish.
+7. `updated` in `roster.json`. Do not touch `version.json`.
+8. `python3 tools/check.py` must say OK. Then `python3 tools/publish.py roster -m "what changed"` (see `PUBLISHING.md`).
 
 Free agents, a second trade and the line-up need `libo29roster.so` F170 or newer; older ones leave such a player where he is or ignore the line-up.
