@@ -1,8 +1,19 @@
 {
   "format": 1,
-  "version": 5,
+  "version": 6,
   "date": "2027-01-02",
   "status": "test",
   "roster": "roster.json",
-  "portraits": []
+  "portraits": [],
+  "portraits_team": [
+    {
+      "file": "2444_warriors.png",
+      "size": 75540,
+      "number": 2444,
+      "team": "Warriors",
+      "status": "official",
+      "index": 197,
+      "uid": 2454
+    }
+  ]
 }
